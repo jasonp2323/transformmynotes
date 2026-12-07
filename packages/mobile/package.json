@@ -9,7 +9,7 @@
     "bump-version": "tsx scripts/bump-version.ts"
   },
   "dependencies": {
-    "@capacitor/android": "^8.6.2",
+    "@capacitor/android": "^9.0.0",
     "@capacitor/app": "^8.1.2",
     "@capacitor/browser": "^8.0.5",
     "@capacitor/camera": "^8.2.6",
