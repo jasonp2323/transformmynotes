@@ -1,5 +1,37 @@
 # Changelog
 
+## [1.100.9](https://github.com/jasonp2323/transformmynotes/compare/transformmynotes-v1.100.8...transformmynotes-v1.100.9) (2026-12-07)
+
+
+### 🧰 Maintenance
+
+* **deps-dev:** bump @capacitor/assets from 3.0.5 to 4.0.0 ([#779](https://github.com/jasonp2323/transformmynotes/issues/779)) ([99596b1](https://github.com/jasonp2323/transformmynotes/commit/99596b1d2eb82ef7607d4659f67ad03c68040274))
+* **deps-dev:** bump brace-expansion from 1.1.18 to 1.1.22 ([#783](https://github.com/jasonp2323/transformmynotes/issues/783)) ([c85719a](https://github.com/jasonp2323/transformmynotes/commit/c85719a2ed8d5d3948e3b9b17be9fa16cc4eb484))
+* **deps-dev:** bump handlebars from 4.7.9 to 4.7.10 ([#771](https://github.com/jasonp2323/transformmynotes/issues/771)) ([a630d94](https://github.com/jasonp2323/transformmynotes/commit/a630d94ace6746c1b2dad9a03641325cd51377b8))
+* **deps-dev:** bump postcss-selector-parser from 6.1.4 to 6.1.5 ([#775](https://github.com/jasonp2323/transformmynotes/issues/775)) ([3d213c8](https://github.com/jasonp2323/transformmynotes/commit/3d213c8d33733b49e474a8dcccdf057fb0c16824))
+* **deps-dev:** bump proxy-addr from 2.0.7 to 2.0.8 ([#772](https://github.com/jasonp2323/transformmynotes/issues/772)) ([ad56d33](https://github.com/jasonp2323/transformmynotes/commit/ad56d332248dd89b252d515f2877eedddb3c7ca8))
+* **deps-dev:** bump qs from 6.15.2 to 6.17.1 ([#777](https://github.com/jasonp2323/transformmynotes/issues/777)) ([6ec06cc](https://github.com/jasonp2323/transformmynotes/commit/6ec06cc9d4c7734125076ea4b4e5249f5d720212))
+* **deps:** bump @capacitor/android from 8.6.2 to 9.0.0 ([#788](https://github.com/jasonp2323/transformmynotes/issues/788)) ([6976a09](https://github.com/jasonp2323/transformmynotes/commit/6976a09a4869545316f3cee53efa96a8bf06dbc4))
+* **deps:** bump @capacitor/app from 8.1.2 to 9.0.2 ([#789](https://github.com/jasonp2323/transformmynotes/issues/789)) ([f56eba4](https://github.com/jasonp2323/transformmynotes/commit/f56eba42731757096831314721299d76cbe6587a))
+* **deps:** bump @capacitor/camera from 8.2.6 to 9.0.0 ([#793](https://github.com/jasonp2323/transformmynotes/issues/793)) ([9f4e61b](https://github.com/jasonp2323/transformmynotes/commit/9f4e61b06b42266d5232f5673e47b9a249f9e331))
+* **deps:** bump @capacitor/cli from 8.6.2 to 9.1.0 ([#792](https://github.com/jasonp2323/transformmynotes/issues/792)) ([18ea6fc](https://github.com/jasonp2323/transformmynotes/commit/18ea6fcc7681f9f2a5319b93488a83ffc7b39f04))
+* **deps:** bump @capacitor/core from 8.6.2 to 9.0.0 ([#795](https://github.com/jasonp2323/transformmynotes/issues/795)) ([b15ca47](https://github.com/jasonp2323/transformmynotes/commit/b15ca47c4a8efab1d0ada3781219b41b19831742))
+* **deps:** bump @capacitor/splash-screen from 8.0.2 to 9.0.2 ([#791](https://github.com/jasonp2323/transformmynotes/issues/791)) ([af218a5](https://github.com/jasonp2323/transformmynotes/commit/af218a523a8f43b78b1e60a7f2eaa9297c9c84a0))
+* **deps:** bump @capacitor/status-bar from 8.0.4 to 9.0.2 ([#790](https://github.com/jasonp2323/transformmynotes/issues/790)) ([a5536de](https://github.com/jasonp2323/transformmynotes/commit/a5536dec93030d13c1bc803a3102e15c4c3ef4c1))
+* **deps:** bump glob from 13.0.6 to 13.0.7 ([#786](https://github.com/jasonp2323/transformmynotes/issues/786)) ([155fb1f](https://github.com/jasonp2323/transformmynotes/commit/155fb1f241cb0246591aec32ec785662d16d16f6))
+* **deps:** bump tar from 7.5.16 to 7.5.23 ([#784](https://github.com/jasonp2323/transformmynotes/issues/784)) ([59ffd7a](https://github.com/jasonp2323/transformmynotes/commit/59ffd7aa38d84f845dd16059471ee412decffa05))
+* **deps:** bump the minor-patch group with 10 updates ([#767](https://github.com/jasonp2323/transformmynotes/issues/767)) ([1129fd5](https://github.com/jasonp2323/transformmynotes/commit/1129fd585924213e84e7ecdc051018da238f4c34))
+* **deps:** bump the minor-patch group with 15 updates ([#776](https://github.com/jasonp2323/transformmynotes/issues/776)) ([04355f7](https://github.com/jasonp2323/transformmynotes/commit/04355f7d9586a0083eac20fa139dfbdffab324c4))
+* **deps:** bump the minor-patch group with 16 updates ([#769](https://github.com/jasonp2323/transformmynotes/issues/769)) ([35203a3](https://github.com/jasonp2323/transformmynotes/commit/35203a3d3a372f4e8b576a460fc03d2f689fa032))
+* **deps:** bump the minor-patch group with 22 updates ([#773](https://github.com/jasonp2323/transformmynotes/issues/773)) ([35c0338](https://github.com/jasonp2323/transformmynotes/commit/35c0338a0bf4f7cec364f3681cd2a3a0bb6d2d90))
+* **deps:** bump the minor-patch group with 24 updates ([#781](https://github.com/jasonp2323/transformmynotes/issues/781)) ([097cf4e](https://github.com/jasonp2323/transformmynotes/commit/097cf4e21879237f873f883b42ec2c4a2ff2bfc7))
+* **deps:** bump the minor-patch group with 26 updates ([#785](https://github.com/jasonp2323/transformmynotes/issues/785)) ([fa20e22](https://github.com/jasonp2323/transformmynotes/commit/fa20e22bc27a060f7a3aaba1ea6246d834202d03))
+* **deps:** bump the minor-patch group with 28 updates ([#782](https://github.com/jasonp2323/transformmynotes/issues/782)) ([bdf1ca0](https://github.com/jasonp2323/transformmynotes/commit/bdf1ca04c543dc2da108d61cbc01653d8cfa4f62))
+* **deps:** bump the minor-patch group with 30 updates ([#774](https://github.com/jasonp2323/transformmynotes/issues/774)) ([ed9c308](https://github.com/jasonp2323/transformmynotes/commit/ed9c308c9c7f563fab9d98e30a9dfa7c4fd6b081))
+* **deps:** bump the minor-patch group with 30 updates ([#778](https://github.com/jasonp2323/transformmynotes/issues/778)) ([9f3446b](https://github.com/jasonp2323/transformmynotes/commit/9f3446b460b1cc38bbaf23e8b7d1d7b933550bf4))
+* **deps:** bump the minor-patch group with 32 updates ([#770](https://github.com/jasonp2323/transformmynotes/issues/770)) ([f6b7ef2](https://github.com/jasonp2323/transformmynotes/commit/f6b7ef26db6e006ea7bae4aab06f9f8f12073ce4))
+* **deps:** bump unpdf from 1.9.1 to 2.1.0 ([#780](https://github.com/jasonp2323/transformmynotes/issues/780)) ([fda1ebc](https://github.com/jasonp2323/transformmynotes/commit/fda1ebc224cd85e723c1cc11dbebce29c2c4406d))
+
 ## [1.100.8](https://github.com/jasonp2323/transformmynotes/compare/transformmynotes-v1.100.7...transformmynotes-v1.100.8) (2026-09-23)
 
 
