@@ -26,7 +26,7 @@
     "@tiptap/extension-table-header": "^3.35.2",
     "@tiptap/extension-table-row": "^3.35.2",
     "@tiptap/starter-kit": "^3.35.2",
-    "epub2": "^3.0.2",
+    "epub2": "^4.0.0",
     "mammoth": "^1.13.1",
     "@mozilla/readability": "^0.6.0",
     "ip-range-check": "^0.2.1",
