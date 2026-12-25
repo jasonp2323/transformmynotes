@@ -9,20 +9,20 @@
     "bump-version": "tsx scripts/bump-version.ts"
   },
   "dependencies": {
-    "@capacitor/android": "^9.1.1",
-    "@capacitor/app": "^9.0.2",
-    "@capacitor/browser": "^9.0.2",
-    "@capacitor/camera": "^9.0.0",
-    "@capacitor/cli": "^9.1.1",
-    "@capacitor/core": "^9.1.1",
-    "@capacitor/push-notifications": "^9.0.2",
-    "@capacitor/splash-screen": "^9.0.2",
-    "@capacitor/status-bar": "^9.0.2"
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/camera": "^9.0.1",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/push-notifications": "^9.0.3",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3"
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@types/node": "^26.6.11",
-    "tsx": "^4.23.15",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
     "typescript": "^5.6.3"
   }
 }
